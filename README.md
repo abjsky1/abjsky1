@@ -48,7 +48,7 @@
   📄 [`기록`](https://github.com/abjsky1/personal_project/blob/main/docs/troubleshooting/2026-11-18-deploy-first-request-slow.md)
 - **트러블슈팅, 큰 사진 메모리 부족**: 점검 중 48MP 세로 사진이 운영 힙(512MB)에서 실패하는 것을 재현했고, 긴 변 2560으로 줄여 읽게 바꿔 필요한 최소 힙을 896MB에서 320MB로 줄였습니다.<br />
   📄 [`ImageProcessor.java`](https://github.com/abjsky1/personal_project/blob/main/backend/src/main/java/backend/image/ImageProcessor.java) [`기록`](https://github.com/abjsky1/personal_project/blob/main/docs/troubleshooting/2026-11-19-large-photo-oom.md)
-- **운영**: 15일 동안 화면 조회 6,195회, AI 분석 평균 2.4초 (베타 55건 중 실패 0건)
+- **운영**: 15일 동안 화면 조회 6,195회, AI 분석 p50 2.4초, p95 4.1초 (운영 127건, 실패 0건)
 
 <br />
 
