@@ -99,7 +99,7 @@
 
 | 기간 | 저장소 | 내용 |
 |:---:|---|---|
-| 2026.07 | [KDT](https://github.com/abjsky1/KDT) | HTML, CSS, JavaScript로 화면과 게시판 기능 만들기, 첫 팀 프로젝트 |
+| 2026.07 | [HTML_JS_CSS](https://github.com/abjsky1/HTML_JS_CSS) | HTML, CSS, JavaScript 기초, DOM, 웹 스토리지, 게시판 기능 만들기 |
 | 2026.07 ~ 08 | [JAVA_BACKEND](https://github.com/abjsky1/JAVA_BACKEND) | Java 문법, Controller, DAO, DTO 구조로 게시판과 상품 관리 만들기, MySQL SQL |
 | 2026.08 ~ 10 | [springweb](https://github.com/abjsky1/springweb) | Spring Boot MVC(Controller, Service), JPA 연동, REST API |
 | 2026.09 ~ 10 | [B_react](https://github.com/abjsky1/B_react) | React 컴포넌트, 라우터, Hooks(useRef, useMemo, useCallback), axios 외부 API, 게시판 화면 |
