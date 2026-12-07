@@ -120,7 +120,7 @@
 <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
 
 <img src="./profile/stats.svg" width="49%" />
-<img src="https://streak-stats.demolab.com?user=abjsky1&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=0F172A" width="49%" />
+<img src="https://streak-stats.demolab.com?user=abjsky1&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=0F172A&border_radius=0" width="49%" />
 
 </div>
 

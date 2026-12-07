@@ -31,7 +31,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&hide_rank=true&hide=stars,issues,contribs&icon_color=2563EB&title_color=0F172A
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&hide_rank=true&hide=stars,issues,contribs&icon_color=2563EB&title_color=0F172A&border_radius=0
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
