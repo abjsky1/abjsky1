@@ -1,0 +1,38 @@
+name: Pinned gists
+
+# 프로필에 고정하는 Gist 2개를 갱신한다.
+# - productive-box: 커밋을 주로 하는 시간대 (아침형, 저녁형)
+# - github-stats-box: 커밋, PR, 이슈 수
+# Gist를 고치려면 gist 권한이 있는 개인 토큰이 필요해서 저장소 Secret GIST_TOKEN을 쓴다.
+# 토큰은 gist 권한만 준다. 이 워크플로는 저장소에 아무것도 쓰지 않는다.
+
+on:
+  schedule:
+    - cron: "30 18 * * *" # 매일 03:30 (한국 시간)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  productive-box:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: maxam2017/productive-box@94a79b346d2c07214d7587ba66138d415ac9c33c # v1.2.0
+        env:
+          GH_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: a2d9a2ba93d390d65722559f21940135
+          TIMEZONE: Asia/Seoul
+
+  github-stats-box:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npx --yes github-stats-box@1.0.0
+        env:
+          GH_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: db828ea562b0ea93303a569ee8e43650
+          ALL_COMMITS: true
+          K_FORMAT: false
