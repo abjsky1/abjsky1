@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Backend%20Developer&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Experience%20into%20System&descSize=18&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Backend%20Developer&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Experience%20into%20System&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 ### 직접 겪어 본 경험을 시스템으로 바꾸는 백엔드 개발자 안병준입니다
 
@@ -21,12 +21,12 @@
 
 | 분야 | 기술 |
 |:---:|---|
-| **Backend** | Java, Spring Boot, JPA, MyBatis, Spring AOP, WebSocket(STOMP), JWT |
-| **Database** | MySQL, Redis |
-| **Infra** | AWS (EC2, RDS, S3), Docker, Nginx, GitHub Actions |
-| **AI** | Gemini API, Python (scikit-learn, TensorFlow, Streamlit) |
-| **Frontend** | JSP, React, Flutter |
-| **협업** | Git, GitHub, Jira |
+| **Backend** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![Spring AOP](https://img.shields.io/badge/Spring_AOP-6DB33F?style=flat-square&logo=spring&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket(STOMP)-010101?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white) |
+| **Infra** | ![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square) ![AWS RDS](https://img.shields.io/badge/AWS_RDS-FF9900?style=flat-square) ![AWS S3](https://img.shields.io/badge/AWS_S3-FF9900?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **AI** | ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
+| **Frontend** | ![JSP](https://img.shields.io/badge/JSP-007396?style=flat-square) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
+| **협업** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
 
 <br />
 
@@ -97,6 +97,10 @@
 
 풀스택 과정에서 날마다 배우며 작성한 코드입니다. 폴더마다 날짜가 붙어 있어 배운 순서대로 볼 수 있습니다.
 
+<details>
+<summary><b>공부 저장소 5개 펼쳐 보기</b></summary>
+<br />
+
 | 기간 | 저장소 | 내용 |
 |:---:|---|---|
 | 2026.07 | [HTML_JS_CSS](https://github.com/abjsky1/HTML_JS_CSS) | HTML, CSS, JavaScript 기초, DOM, 웹 스토리지, 게시판 기능 만들기 |
@@ -105,13 +109,17 @@
 | 2026.09 ~ 10 | [B_react](https://github.com/abjsky1/B_react) | React 컴포넌트, 라우터, Hooks(useRef, useMemo, useCallback), axios 외부 API, 게시판 화면 |
 | 2026.10 ~ 11 | [python](https://github.com/abjsky1/python) | Python 기초부터 머신러닝(군집화, 텍스트), 딥러닝 실습 |
 
+</details>
+
 <br />
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=abjsky1&show_icons=true&hide_border=true&hide_rank=true&hide=stars,issues,contribs&icon_color=2563EB&title_color=0F172A" height="165" />
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
+
+<img src="./profile/stats.svg" height="165" />
 <img src="https://streak-stats.demolab.com?user=abjsky1&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=0F172A" height="165" />
 
 </div>
