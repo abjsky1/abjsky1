@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">abjsky1&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Commits  (last year) : 1422, Total PRs: 193</desc>
+        <desc id="descId">Total Commits  (last year) : 1436, Total PRs: 196</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 137.06398533752272;
+        stroke-dashoffset: 136.85677979003296;
       }
     }
   
@@ -173,7 +173,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >193</text>
+      >196</text>
     </g>
   </g>
     </svg>
